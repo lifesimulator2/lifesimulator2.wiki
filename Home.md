@@ -1,0 +1,1 @@
+Wiki se nachází na této stránce : http://cs.life-simulator-ii.wikia.com/wiki/Life_Simulator_II
